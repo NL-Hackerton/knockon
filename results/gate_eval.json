@@ -1,0 +1,753 @@
+{
+ "summary": {
+  "as built": {
+   "requests": 24,
+   "silent": 6,
+   "partial": 14,
+   "wrong_value": 2,
+   "correct": 2,
+   "gate_correct": 24,
+   "wrong_answers_without_gate": 22,
+   "wrong_answers_flagged": 22,
+   "false_alarms": 0,
+   "confusion": {
+    "silent": {
+     "no_effect": 6,
+     "partial": 0,
+     "caution": 0,
+     "reaches": 0
+    },
+    "partial": {
+     "no_effect": 0,
+     "partial": 10,
+     "caution": 4,
+     "reaches": 0
+    },
+    "wrong_value": {
+     "no_effect": 0,
+     "partial": 0,
+     "caution": 2,
+     "reaches": 0
+    },
+    "correct": {
+     "no_effect": 0,
+     "partial": 0,
+     "caution": 0,
+     "reaches": 2
+    }
+   }
+  },
+  "repaired": {
+   "requests": 24,
+   "silent": 0,
+   "partial": 0,
+   "wrong_value": 0,
+   "correct": 24,
+   "gate_correct": 24,
+   "wrong_answers_without_gate": 0,
+   "wrong_answers_flagged": 0,
+   "false_alarms": 0,
+   "confusion": {
+    "silent": {
+     "no_effect": 0,
+     "partial": 0,
+     "caution": 0,
+     "reaches": 0
+    },
+    "partial": {
+     "no_effect": 0,
+     "partial": 0,
+     "caution": 0,
+     "reaches": 0
+    },
+    "wrong_value": {
+     "no_effect": 0,
+     "partial": 0,
+     "caution": 0,
+     "reaches": 0
+    },
+    "correct": {
+     "no_effect": 0,
+     "partial": 0,
+     "caution": 0,
+     "reaches": 24
+    }
+   }
+  }
+ },
+ "results": [
+  {
+   "variant": "as built",
+   "workbook": "saas_plan.xlsx",
+   "request": "Raise the tax rate to 25% and show the new 2032 net income",
+   "input": "Assumptions!C12",
+   "target": "P&L!H15",
+   "delta": 0.0,
+   "delta_repaired": -298013.3706031656,
+   "truth": "silent",
+   "verdict": "no_effect",
+   "correct": true,
+   "reasons": [
+    "P&L!H14 type the input's value instead of reading it"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "saas_plan.xlsx",
+   "request": "Churn goes up to 10%: how many customers do we end 2032 with?",
+   "input": "Assumptions!C6",
+   "target": "Summary!C7",
+   "delta": -58.75701254400019,
+   "delta_repaired": -73.75892754048004,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Revenue!H6: =H5+Assumptions!$C$5 breaks the row pattern of Revenue!F6 and Revenue!G6 (=G5*(1-Churn)+Assumptions!$C$5)"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "saas_plan.xlsx",
+   "request": "Cost inflation is 6% now: update 2032 cost of revenue",
+   "input": "Assumptions!C10",
+   "target": "P&L!H6",
+   "delta": 223185.6967603853,
+   "delta_repaired": 438944.8936838759,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Costs!D8, Costs!E8, Costs!F8, Costs!G8, Costs!H8 type the input's value instead of reading it"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "saas_plan.xlsx",
+   "request": "Set marketing uplift to 20% and update 2032 sales and marketing spend",
+   "input": "Assumptions!C13",
+   "target": "P&L!H10",
+   "delta": 0.0,
+   "delta_repaired": 150536.8521081931,
+   "truth": "silent",
+   "verdict": "no_effect",
+   "correct": true,
+   "reasons": [
+    "no formula reads Assumptions!C13"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "saas_plan.xlsx",
+   "request": "Use a 7% yearly price increase: total revenue 2027-2032?",
+   "input": "Assumptions!C8",
+   "target": "Summary!C5",
+   "delta": 4105682.225412369,
+   "delta_repaired": 4042412.942637652,
+   "truth": "partial",
+   "verdict": "caution",
+   "correct": true,
+   "reasons": [
+    "inconsistent_formula at Revenue!H6: =H5+Assumptions!$C$5 breaks the row pattern of Revenue!F6 and Revenue!G6 (=G5*(1-Churn)+Assumptions!$C$5)"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "saas_plan.xlsx",
+   "request": "Hosting costs 1,800 per customer: 2032 gross margin?",
+   "input": "Assumptions!C9",
+   "target": "Summary!C8",
+   "delta": -0.02572361078045904,
+   "delta_repaired": -0.024884765152402122,
+   "truth": "partial",
+   "verdict": "caution",
+   "correct": true,
+   "reasons": [
+    "inconsistent_formula at Revenue!H6: =H5+Assumptions!$C$5 breaks the row pattern of Revenue!F6 and Revenue!G6 (=G5*(1-Churn)+Assumptions!$C$5)"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "saas_plan.xlsx",
+   "request": "One support FTE per 50 customers: 2032 operating profit?",
+   "input": "Assumptions!C14",
+   "target": "P&L!H12",
+   "delta": -462328.10291199945,
+   "delta_repaired": -346746.077184001,
+   "truth": "partial",
+   "verdict": "caution",
+   "correct": true,
+   "reasons": [
+    "blank_reference at P&L!H17: P&L!C17..H17 (6 cells): =Costs!C16 reads Costs!C16, a blank cell; 1 output(s) downstream",
+    "inconsistent_formula at Revenue!H6: =H5+Assumptions!$C$5 breaks the row pattern of Revenue!F6 and Revenue!G6 (=G5*(1-Churn)+Assumptions!$C$5)"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "saas_plan.xlsx",
+   "request": "Start from 500 customers: total revenue 2027-2032?",
+   "input": "Assumptions!C4",
+   "target": "Summary!C5",
+   "delta": 5112656.467130035,
+   "delta_repaired": 5080355.401034251,
+   "truth": "partial",
+   "verdict": "caution",
+   "correct": true,
+   "reasons": [
+    "inconsistent_formula at Revenue!H6: =H5+Assumptions!$C$5 breaks the row pattern of Revenue!F6 and Revenue!G6 (=G5*(1-Churn)+Assumptions!$C$5)"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Benefits rate goes to 32%: total people cost?",
+   "input": "Inputs!C4",
+   "target": "Summary!C3",
+   "delta": 236621.69999999553,
+   "delta_repaired": 292470.299999997,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Departments!F7 type the input's value instead of reading it",
+    "Departments!F7: =C7*E7*0.3 breaks the column pattern of Departments!F6 and Departments!F8 (=C8*E8*Benefits)",
+    "Departments!H4:H10 (read by Departments!H13) stops before Departments!H11 'People | Total cost', which continues the same pattern and is read by nothing"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Benefits rate goes to 32%: what does Sales cost in total?",
+   "input": "Inputs!C4",
+   "target": "Departments!H7",
+   "delta": 0.0,
+   "delta_repaired": 45705.60000000009,
+   "truth": "silent",
+   "verdict": "no_effect",
+   "correct": true,
+   "reasons": [
+    "Departments!F7 type the input's value instead of reading it",
+    "Departments!F7: =C7*E7*0.3 breaks the column pattern of Departments!F6 and Departments!F8 (=C8*E8*Benefits)"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Add two people to the People team: total people cost?",
+   "input": "Departments!C11",
+   "target": "Summary!C3",
+   "delta": 0.0,
+   "delta_repaired": 279236.7899999991,
+   "truth": "silent",
+   "verdict": "no_effect",
+   "correct": true,
+   "reasons": [
+    "Departments!H4:H10 (read by Departments!H13) stops before Departments!H11 'People | Total cost', which continues the same pattern and is read by nothing"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Raise People team base salary to 105,000: total people cost?",
+   "input": "Departments!D11",
+   "target": "Summary!C3",
+   "delta": 0.0,
+   "delta_repaired": 49863.71249999851,
+   "truth": "silent",
+   "verdict": "no_effect",
+   "correct": true,
+   "reasons": [
+    "Departments!H4:H10 (read by Departments!H13) stops before Departments!H11 'People | Total cost', which continues the same pattern and is read by nothing"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Plan a 4% annual raise: total budget?",
+   "input": "Inputs!C5",
+   "target": "Summary!C6",
+   "delta": 93870.41749999672,
+   "delta_repaired": 97242.84249999374,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Departments!H4:H10 (read by Departments!H13) stops before Departments!H11 'People | Total cost', which continues the same pattern and is read by nothing"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Payroll tax is 8%: cost per head?",
+   "input": "Inputs!C6",
+   "target": "Summary!C7",
+   "delta": 415.18720588230644,
+   "delta_repaired": 430.1033823528851,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Departments!H4:H10 (read by Departments!H13) stops before Departments!H11 'People | Total cost', which continues the same pattern and is read by nothing"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Equipment costs 3,000 per hire: total budget?",
+   "input": "Inputs!C7",
+   "target": "Summary!C6",
+   "delta": 71400.0,
+   "delta_repaired": 71400.0,
+   "truth": "wrong_value",
+   "verdict": "caution",
+   "correct": true,
+   "reasons": [
+    "inconsistent_formula at Departments!F7: =C7*E7*0.3 breaks the column pattern of Departments!F6 and Departments!F8 (=C8*E8*Benefits)",
+    "range_gap at Departments!H13: Departments!H4:H10 (read by Departments!H13) stops before Departments!H11 'People | Total cost', which continues the same pattern and is read by nothing"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "loan_schedule.xlsx",
+   "request": "Rate goes to 7.5%: total interest over the loan?",
+   "input": "Terms!C5",
+   "target": "Summary!C3",
+   "delta": 142745.60823804722,
+   "delta_repaired": 164530.934261363,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Schedule!D9: typed value 101237.42 sits in a column of copies of =C10*Terms!$C$5 (Schedule!D8, Schedule!D10); inputs upstream of that formula stop here, 21 cell(s) downstream"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "loan_schedule.xlsx",
+   "request": "Rate goes to 7.5%: year 8 interest?",
+   "input": "Terms!C5",
+   "target": "Schedule!D11",
+   "delta": 9915.155676053226,
+   "delta_repaired": 11168.753970269987,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Schedule!D9: typed value 101237.42 sits in a column of copies of =C10*Terms!$C$5 (Schedule!D8, Schedule!D10); inputs upstream of that formula stop here, 21 cell(s) downstream"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "loan_schedule.xlsx",
+   "request": "Rate goes to 7.5%: balance left after year 10?",
+   "input": "Terms!C5",
+   "target": "Summary!C7",
+   "delta": -21785.326023315603,
+   "delta_repaired": 0.0,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Schedule!D9: typed value 101237.42 sits in a column of copies of =C10*Terms!$C$5 (Schedule!D8, Schedule!D10); inputs upstream of that formula stop here, 21 cell(s) downstream"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "loan_schedule.xlsx",
+   "request": "Borrow 3,000,000 instead: total cost of borrowing?",
+   "input": "Terms!C4",
+   "target": "Summary!C6",
+   "delta": 176354.06501628924,
+   "delta_repaired": 200523.4502783392,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Schedule!D9: typed value 101237.42 sits in a column of copies of =C10*Terms!$C$5 (Schedule!D8, Schedule!D10); inputs upstream of that formula stop here, 21 cell(s) downstream"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "loan_schedule.xlsx",
+   "request": "The fee is 1.5%: total cost of borrowing?",
+   "input": "Terms!C7",
+   "target": "Summary!C6",
+   "delta": 12500.0,
+   "delta_repaired": 12500.0,
+   "truth": "wrong_value",
+   "verdict": "caution",
+   "correct": true,
+   "reasons": [
+    "pasted_value at Schedule!D9: typed value 101237.42 sits in a column of copies of =C10*Terms!$C$5 (Schedule!D8, Schedule!D10); inputs upstream of that formula stop here, 21 cell(s) downstream"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "group_plan.xlsx",
+   "request": "Raise the tax rate to 25%: group net income?",
+   "input": "Drivers!B6",
+   "target": "Consolidation!D14",
+   "delta": -384404.96650294773,
+   "delta_repaired": -418924.2128092814,
+   "truth": "partial",
+   "verdict": "partial",
+   "correct": true,
+   "reasons": [
+    "Region 07!C63, Region 07!D63, Region 07!E63, Region 07!F63, Region 07!G63, Region 07!H63 type the input's value instead of reading it"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "group_plan.xlsx",
+   "request": "Raise the tax rate to 25%: Region 07 net income?",
+   "input": "Drivers!B6",
+   "target": "Region 07!AA64",
+   "delta": 0.0,
+   "delta_repaired": -31962.265098456992,
+   "truth": "silent",
+   "verdict": "no_effect",
+   "correct": true,
+   "reasons": [
+    "Region 07!C63, Region 07!D63, Region 07!E63, Region 07!F63, Region 07!G63, Region 07!H63 type the input's value instead of reading it"
+   ]
+  },
+  {
+   "variant": "as built",
+   "workbook": "group_plan.xlsx",
+   "request": "Prices up 5% across the board: group revenue in reporting currency?",
+   "input": "Drivers!B3",
+   "target": "Consolidation!C14",
+   "delta": 523655.2660116013,
+   "delta_repaired": 523655.2660116013,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "as built",
+   "workbook": "group_plan.xlsx",
+   "request": "FX rate moves to 1.10: group net income in reporting currency?",
+   "input": "Drivers!B5",
+   "target": "Consolidation!D14",
+   "delta": 153217.65190709662,
+   "delta_repaired": 153217.65190709662,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "saas_plan.xlsx",
+   "request": "Raise the tax rate to 25% and show the new 2032 net income",
+   "input": "Assumptions!C12",
+   "target": "P&L!H15",
+   "delta": -298013.3706031656,
+   "delta_repaired": -298013.3706031656,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "saas_plan.xlsx",
+   "request": "Churn goes up to 10%: how many customers do we end 2032 with?",
+   "input": "Assumptions!C6",
+   "target": "Summary!C7",
+   "delta": -73.75892754048004,
+   "delta_repaired": -73.75892754048004,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "saas_plan.xlsx",
+   "request": "Cost inflation is 6% now: update 2032 cost of revenue",
+   "input": "Assumptions!C10",
+   "target": "P&L!H6",
+   "delta": 438944.8936838759,
+   "delta_repaired": 438944.8936838759,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "saas_plan.xlsx",
+   "request": "Set marketing uplift to 20% and update 2032 sales and marketing spend",
+   "input": "Assumptions!C13",
+   "target": "P&L!H10",
+   "delta": 150536.8521081931,
+   "delta_repaired": 150536.8521081931,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "saas_plan.xlsx",
+   "request": "Use a 7% yearly price increase: total revenue 2027-2032?",
+   "input": "Assumptions!C8",
+   "target": "Summary!C5",
+   "delta": 4042412.942637652,
+   "delta_repaired": 4042412.942637652,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "saas_plan.xlsx",
+   "request": "Hosting costs 1,800 per customer: 2032 gross margin?",
+   "input": "Assumptions!C9",
+   "target": "Summary!C8",
+   "delta": -0.024884765152402122,
+   "delta_repaired": -0.024884765152402122,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "saas_plan.xlsx",
+   "request": "One support FTE per 50 customers: 2032 operating profit?",
+   "input": "Assumptions!C14",
+   "target": "P&L!H12",
+   "delta": -346746.077184001,
+   "delta_repaired": -346746.077184001,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "saas_plan.xlsx",
+   "request": "Start from 500 customers: total revenue 2027-2032?",
+   "input": "Assumptions!C4",
+   "target": "Summary!C5",
+   "delta": 5080355.401034251,
+   "delta_repaired": 5080355.401034251,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Benefits rate goes to 32%: total people cost?",
+   "input": "Inputs!C4",
+   "target": "Summary!C3",
+   "delta": 292470.299999997,
+   "delta_repaired": 292470.299999997,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Benefits rate goes to 32%: what does Sales cost in total?",
+   "input": "Inputs!C4",
+   "target": "Departments!H7",
+   "delta": 45705.60000000009,
+   "delta_repaired": 45705.60000000009,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Add two people to the People team: total people cost?",
+   "input": "Departments!C11",
+   "target": "Summary!C3",
+   "delta": 279236.7899999991,
+   "delta_repaired": 279236.7899999991,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Raise People team base salary to 105,000: total people cost?",
+   "input": "Departments!D11",
+   "target": "Summary!C3",
+   "delta": 49863.71249999851,
+   "delta_repaired": 49863.71249999851,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Plan a 4% annual raise: total budget?",
+   "input": "Inputs!C5",
+   "target": "Summary!C6",
+   "delta": 97242.84249999374,
+   "delta_repaired": 97242.84249999374,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Payroll tax is 8%: cost per head?",
+   "input": "Inputs!C6",
+   "target": "Summary!C7",
+   "delta": 430.1033823528851,
+   "delta_repaired": 430.1033823528851,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "headcount_budget.xlsx",
+   "request": "Equipment costs 3,000 per hire: total budget?",
+   "input": "Inputs!C7",
+   "target": "Summary!C6",
+   "delta": 71400.0,
+   "delta_repaired": 71400.0,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "loan_schedule.xlsx",
+   "request": "Rate goes to 7.5%: total interest over the loan?",
+   "input": "Terms!C5",
+   "target": "Summary!C3",
+   "delta": 164530.934261363,
+   "delta_repaired": 164530.934261363,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "loan_schedule.xlsx",
+   "request": "Rate goes to 7.5%: year 8 interest?",
+   "input": "Terms!C5",
+   "target": "Schedule!D11",
+   "delta": 11168.753970269987,
+   "delta_repaired": 11168.753970269987,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "loan_schedule.xlsx",
+   "request": "Rate goes to 7.5%: balance left after year 10?",
+   "input": "Terms!C5",
+   "target": "Summary!C7",
+   "delta": 0.0,
+   "delta_repaired": 0.0,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "loan_schedule.xlsx",
+   "request": "Borrow 3,000,000 instead: total cost of borrowing?",
+   "input": "Terms!C4",
+   "target": "Summary!C6",
+   "delta": 200523.4502783392,
+   "delta_repaired": 200523.4502783392,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "loan_schedule.xlsx",
+   "request": "The fee is 1.5%: total cost of borrowing?",
+   "input": "Terms!C7",
+   "target": "Summary!C6",
+   "delta": 12500.0,
+   "delta_repaired": 12500.0,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "group_plan.xlsx",
+   "request": "Raise the tax rate to 25%: group net income?",
+   "input": "Drivers!B6",
+   "target": "Consolidation!D14",
+   "delta": -418924.2128092814,
+   "delta_repaired": -418924.2128092814,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "group_plan.xlsx",
+   "request": "Raise the tax rate to 25%: Region 07 net income?",
+   "input": "Drivers!B6",
+   "target": "Region 07!AA64",
+   "delta": -31962.265098456992,
+   "delta_repaired": -31962.265098456992,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "group_plan.xlsx",
+   "request": "Prices up 5% across the board: group revenue in reporting currency?",
+   "input": "Drivers!B3",
+   "target": "Consolidation!C14",
+   "delta": 523655.2660116013,
+   "delta_repaired": 523655.2660116013,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  },
+  {
+   "variant": "repaired",
+   "workbook": "group_plan.xlsx",
+   "request": "FX rate moves to 1.10: group net income in reporting currency?",
+   "input": "Drivers!B5",
+   "target": "Consolidation!D14",
+   "delta": 153217.65190709662,
+   "delta_repaired": 153217.65190709662,
+   "truth": "correct",
+   "verdict": "reaches",
+   "correct": true,
+   "reasons": []
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+enron_000.xlsx 1135 0.28 s {'blank_reference': 13, 'inconsistent_formula': 26, 'hardcoded_constant': 27, 'repeated_constant': 2, 'unused_input': 34}
+enron_001.xlsx 2513 1.97 s {'blank_reference': 13, 'inconsistent_formula': 7, 'pasted_value': 2, 'hardcoded_constant': 21, 'repeated_constant': 4, 'unused_input': 5}
+enron_008.xlsx 8506 2.97 s {'blank_reference': 1, 'inconsistent_formula': 222, 'range_gap': 246, 'hardcoded_constant': 6, 'repeated_constant': 3, 'unused_input': 84}
+enron_009.xlsx 3356 0.15 s {'blank_reference': 9, 'pasted_value': 2, 'range_gap': 1, 'unused_input': 5}
+enron_010.xlsx 1601 0.08 s {'external_link': 126}
+enron_012.xlsx 1015 1.14 s {'blank_reference': 1, 'inconsistent_formula': 14, 'pasted_value': 6, 'ref_error': 2, 'external_link': 1, 'hardcoded_constant': 727, 'repeated_constant': 13, 'unused_input': 25}
+enron_014.xlsx 17111 1.18 s {'blank_reference': 9, 'inconsistent_formula': 173, 'pasted_value': 178, 'ref_error': 1, 'hardcoded_constant': 101, 'repeated_constant': 8, 'unused_input': 13}
+enron_021.xlsx 15747 2.92 s {'blank_reference': 24, 'inconsistent_formula': 167, 'pasted_value': 78, 'ref_error': 1, 'hardcoded_constant': 422, 'repeated_constant': 71, 'unused_input': 13}
+enron_023.xlsx 2372 0.44 s {'hardcoded_constant': 1, 'unused_input': 13}
+enron_024.xlsx 11815 2.20 s {'blank_reference': 13, 'range_gap': 2, 'hardcoded_constant': 30, 'repeated_constant': 3}
+enron_026.xlsx 21301 3.86 s {'blank_reference': 19, 'inconsistent_formula': 459, 'hardcoded_constant': 63, 'repeated_constant': 8, 'unused_input': 2}
+enron_030.xlsx 6324 0.24 s {'blank_reference': 9, 'inconsistent_formula': 107, 'range_gap': 5}
+enron_032.xlsx 15426 2.52 s {'blank_reference': 25, 'inconsistent_formula': 355, 'range_gap': 4, 'hardcoded_constant': 50, 'repeated_constant': 2}
+enron_036.xlsx 3349 0.12 s {'blank_reference': 9, 'pasted_value': 2, 'range_gap': 1, 'unused_input': 5}
+enron_038.xlsx 2576 0.05 s {'blank_reference': 1, 'ref_error': 1, 'hardcoded_constant': 7, 'unused_input': 1}
+enron_042.xlsx 1956 0.14 s {'blank_reference': 5, 'constant_shadows_input': 5, 'range_gap': 105, 'hardcoded_constant': 16, 'unused_input': 8}
+enron_046.xlsx 2144 0.16 s {'hardcoded_constant': 1, 'unused_input': 98}
+enron_047.xlsx 1724 0.39 s {'blank_reference': 14, 'hardcoded_constant': 436, 'repeated_constant': 84, 'unused_input': 1050}
+enron_055.xlsx 17058 1.45 s {'blank_reference': 25, 'inconsistent_formula': 144, 'pasted_value': 179, 'ref_error': 1, 'hardcoded_constant': 177, 'repeated_constant': 16, 'unused_input': 13}
+enron_057.xlsx 39229 3.30 s {'blank_reference': 35, 'constant_shadows_input': 22, 'inconsistent_formula': 293, 'pasted_value': 21, 'range_gap': 2, 'ref_error': 1, 'external_link': 2, 'hardcoded_constant': 123, 'repeated_constant': 20, 'unused_input': 278}
+enron_058.xlsx 41734 4.48 s {'blank_reference': 43, 'constant_shadows_input': 22, 'inconsistent_formula': 437, 'pasted_value': 30, 'range_gap': 2, 'external_link': 2, 'hardcoded_constant': 123, 'repeated_constant': 20, 'unused_input': 308}
+enron_059.xlsx 12822 0.53 s {}
+enron_060.xlsx 960 0.19 s {'constant_shadows_input': 13, 'inconsistent_formula': 14, 'pasted_value': 4, 'hardcoded_constant': 251, 'repeated_constant': 11, 'unused_input': 4}
+enron_066.xlsx 1314 0.13 s {'blank_reference': 12, 'hardcoded_constant': 426, 'repeated_constant': 84, 'unused_input': 1050}

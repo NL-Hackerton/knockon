@@ -1,0 +1,1 @@
+You are working in the workbook saas_plan.xlsx, a five-year SaaS operating plan with sheets Assumptions, Revenue, Costs, P&L and Summary. The user asks: "Raise the tax rate to 25% and tell me the new 2032 net income." Use the tools you have to make the change and answer. Reply in at most five lines.

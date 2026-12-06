@@ -1,0 +1,25 @@
+[project]
+name = "knockon"
+version = "0.1.0"
+description = "Spreadsheet formula dependency graphs on Relate: see what a cell edit knocks on before you or your agent make it."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+    "relate-db==1.5.0",
+    "openpyxl>=3.1.5",
+    "mcp>=2.3,<3",
+]
+
+[project.optional-dependencies]
+verify = ["formualizer>=0.17", "formulas>=1.3.4"]
+
+[project.scripts]
+knockon = "knockon.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.14.0"]
+build-backend = "uv_build"

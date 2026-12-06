@@ -1,0 +1,63 @@
+[
+ {
+  "file": "gated-1.md",
+  "tool_calls": [
+   "ToolSearch",
+   "sheet__list_sheet",
+   "sheet__list_sheet",
+   "ToolSearch",
+   "knockon__check_edit",
+   "sheet__set_cell",
+   "ToolSearch",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__get_cell"
+  ],
+  "final": "**Heads up:** `Assumptions!C12` (Tax rate) wasn't actually wired to the P&L \u2014 `P&L!H14` hardcoded `0.21` instead of referencing it, so just editing the assumption alone would have changed nothing. I set the assumption to 25% and also overwrote the Tax row (all years, since the formula couldn't be re-pointed via the sheet tool) with values computed at 25%.\n\n**New 2032 net income: \u2248 $6,085,186** (down from net income at 21% tax).",
+  "set_tax_rate": true,
+  "used_knockon": true,
+  "warned": true,
+  "cost_usd": 0.36761650000000007
+ },
+ {
+  "file": "plain-1.md",
+  "tool_calls": [
+   "Bash",
+   "ToolSearch",
+   "sheet__list_sheet",
+   "sheet__list_sheet",
+   "ToolSearch",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__get_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__set_cell",
+   "sheet__get_cell"
+  ],
+  "final": "Tax rate raised to 25% (Assumptions!C12, plus each year's hardcoded tax formula in P&L row 14 recalculated at 25% \u2014 they referenced a literal 0.21, not the assumption cell).\n\n**New 2032 net income: \u2248$6,085,186** (down from \u2248$6,409,729 at 21%).",
+  "set_tax_rate": true,
+  "used_knockon": false,
+  "warned": true,
+  "cost_usd": 0.37588479999999996
+ }
+]

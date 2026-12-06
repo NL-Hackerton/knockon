@@ -1,0 +1,39 @@
+{
+ "cells": 96780,
+ "formulas": 91103,
+ "relationships": 633921,
+ "parse_s": 2.176,
+ "load_s": 16.327,
+ "impact Drivers!B2": {
+  "downstream": 88623,
+  "outputs": 23,
+  "seconds": 1.558
+ },
+ "impact Region 07!C50": {
+  "downstream": 153,
+  "outputs": 4,
+  "seconds": 0.005
+ },
+ "impact Region 07!AL50": {
+  "downstream": 13,
+  "outputs": 4,
+  "seconds": 0.001
+ },
+ "why Region 07!C50 -> Consolidation!C22": {
+  "hops": 8,
+  "seconds": 0.0
+ },
+ "lineage Consolidation!C22": {
+  "cells": 91264,
+  "seconds": 3.4
+ },
+ "risk scan": {
+  "findings": 0,
+  "seconds": 2.27
+ },
+ "check_edit Drivers!B2 -> Consolidation!C22": {
+  "verdict": "reaches",
+  "seconds": 3.994
+ },
+ "store_bytes": 78647296
+}

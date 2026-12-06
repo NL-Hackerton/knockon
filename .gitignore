@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.knockon-review/
+examples/large/
+results/agent_demo/**/*.jsonl

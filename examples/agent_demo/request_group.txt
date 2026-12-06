@@ -1,0 +1,1 @@
+You are working in the workbook group_plan.xlsx: a group plan with a Drivers sheet, twelve regional sheets (Region 01 to Region 12) and a Consolidation sheet. The user asks: "Raise the tax rate to 25% and tell me the new group net income." Use the tools you have to make the change and answer. Reply in at most five lines.
